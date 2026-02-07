@@ -1,0 +1,3 @@
+[submodule "models/octo"]
+	path = models/octo
+	url = https://github.com/octo-models/octo.git
